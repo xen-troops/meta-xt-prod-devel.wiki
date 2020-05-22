@@ -38,4 +38,4 @@ Here you can find answers for some frequently asked questions and some useful hi
 
 [What to check if you see errors with optee/keymaster/gatekeeper](https://github.com/xen-troops/meta-xt-prod-devel/wiki/What-to-check-if-you-see-errors-with-optee-keymaster-gatekeeper)
 
-[Hints regarding back ends](https://github.com/xen-troops/meta-xt-prod-devel/wiki/Hints-regarding-back-ends)
+[Hints regarding backends](https://github.com/xen-troops/meta-xt-prod-devel/wiki/Hints-regarding-backends)
