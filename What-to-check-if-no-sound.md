@@ -17,6 +17,11 @@ Check playback
 ```
 cat /dev/urandom | aplay -f S24_LE -c 2
 ```
+Also you can check ALSA playback without Pulse plugin, directly to hardware
+```
+systemctl stop pulseaudio
+cat /dev/urandom | aplay -f S24_LE -c 2 -D hw:0,0
+```
 
 Check volume settings
 ```
