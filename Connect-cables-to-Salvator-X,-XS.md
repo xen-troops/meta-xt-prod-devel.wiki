@@ -12,3 +12,5 @@ Pay attention that both monitors and USB input are required to be connected.
 Not connected Ethernet results in significant delay of Android's start.
 
 Micro USB cable is not required and used for obtaining logs.
+
+![](https://github.com/xen-troops/meta-xt-prod-devel/wiki/X8_cables_with_text.jpg)
