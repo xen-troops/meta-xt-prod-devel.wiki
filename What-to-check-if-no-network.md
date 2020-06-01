@@ -5,14 +5,23 @@
 * ping google by IP (get address on your PC)
 If you can ping by IP but can't by name - you have DNS related issue. 
 
-In some cases you may check something of following
+Check addresses of name servers used
+```
+cat /etc/resolv.conf
+```
+If you see '8.8.8.8' - this is Google and this is OK in MOST cases, but not OK if you are inside network which use it's own name servers, so check DNS on working PC in same network.
+
+You can check name servers used for specific interface and fallback servers by
+```
+systemd-resolve --status --no-pager
+```
+
+In some cases you may get additional info using some of following commands
 ```
 journalctl -u systemd-networkd.service --no-pager
 journalctl -u systemd-resolved.service --no-pager
-cat /lib/systemd/network/81-br0.network
-systemctl status dnsmasq
-systemctl status systemd-resolved
-cat /etc/resolv.conf
+systemctl status systemd-resolved --no-pager
+systemctl status dnsmasq --no-pager
 ```
 
 ## domA
