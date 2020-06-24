@@ -28,3 +28,17 @@ Check volume settings
 amixer -c0 set "DVC Out" 1%
 ```
 Pay attention that value higher than 3% results in audio distortions.
+
+## In domA
+At first you need to provide some .wav file to domA
+```
+adb connect <...>
+adb root && adb remount
+adb push 48000_16_2ch.wav /data/
+adb shell sync
+```
+
+After that you can use `tinyplay` to check playback without Android's audio stack. Login into domA and use
+```
+tinyplay /data/48000_16_2ch.wav
+```
