@@ -21,6 +21,9 @@ Here you can find answers for some frequently asked questions and some useful hi
 
 [Set up u-boot environment](https://github.com/xen-troops/meta-xt-prod-devel/wiki/Set-up-u-boot-environment)
 
+[Control phidget](https://github.com/xen-troops/meta-xt-prod-devel/wiki/Control-phidget)
+
+
 ## Tests
 
 [Measure GPU performance by glmark2](https://github.com/xen-troops/meta-xt-prod-devel/wiki/Measure-GPU-performance-by-glmark2)
