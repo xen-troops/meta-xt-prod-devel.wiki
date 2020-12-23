@@ -23,6 +23,7 @@ journalctl -u systemd-resolved.service --no-pager
 systemctl status systemd-resolved --no-pager
 systemctl status dnsmasq --no-pager
 ```
+Also look into https://github.com/xen-troops/manifests/wiki/DHCP for possible hints regarding host settings.
 
 ## domA
 If you see exclamation sign near clock in the top line - you have no network.
