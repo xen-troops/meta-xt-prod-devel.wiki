@@ -23,7 +23,12 @@ journalctl -u systemd-resolved.service --no-pager
 systemctl status systemd-resolved --no-pager
 systemctl status dnsmasq --no-pager
 ```
-Also look into https://github.com/xen-troops/manifests/wiki/DHCP for possible hints regarding host settings.
+Look into https://github.com/xen-troops/manifests/wiki/DHCP for possible hints regarding host settings.
+
+Check that the external interface is properly initialized: `networkctl` should display eth0 as `configured`, not `configuring`.
+If interface stuck in `configuring` this blocks the start of `systemd-networkd-wait-online.service`. 
+
+Check output of `journalctl` for possible duplication of MAC of your board.
 
 ## domA
 If you see exclamation sign near clock in the top line - you have no network.
