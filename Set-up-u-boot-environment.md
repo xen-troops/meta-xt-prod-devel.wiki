@@ -1,1 +1,0 @@
-For now main manual is located at https://github.com/xen-troops/meta-xt-prod-devel/blob/master/doc/u-boot-env.txt
